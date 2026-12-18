@@ -1,0 +1,14 @@
+﻿ID,Activo,Amenaza,Vulnerabilidad,P,I,P×I,Nivel,Tratamiento,Plazo,Origen
+R01,A01/A05,Ransomware,Respaldos no probados y protección de equipos irregular,5,5,25,Crítico,"Mitigar: antimalware actualizado, parches y copias 3-2-1 con restauración",0–30 días,Generado / juicio
+R02,A13/A03,Phishing y robo de credenciales,MFA ausente y formación insuficiente,4,5,20,Crítico,"Mitigar: MFA, capacitación y filtro de correo",0–30 días,Generado / juicio
+R03,A01/A03,Acceso interno indebido,Permisos demasiado amplios y sin revisión,4,5,20,Crítico,"Mitigar: roles por función, mínimo privilegio y revisión trimestral",0–30 días,Generado / juicio
+R04,A12/A01,Pérdida de datos al restaurar,Copias conectadas y sin pruebas frecuentes,3,5,15,Alto,"Mitigar: copia aislada, cifrada y prueba de restauración",1–3 meses,Generado / juicio
+R05,A08/A09,Movimiento lateral e interceptación Wi-Fi,Invitados no aislados de LAN interna,4,4,16,Crítico,"Mitigar: VLAN y SSID separados, ACL y cifrado Wi-Fi",0–30 días,Generado / juicio
+R06,A04/A03,Ataques a servicios web,Parches atrasados y validación débil,3,5,15,Alto,"Mitigar: parches, HTTPS y revisión de desarrollo seguro",1–3 meses,Generado / juicio
+R07,A05/A10,Falla eléctrica o de hardware,UPS y mantenimiento limitados,3,4,12,Alto,"Mitigar: UPS, mantenimiento y recuperación planificada",1–3 meses,Generado / juicio
+R08,A06/A02,Exposición física de expedientes,Control físico y bloqueo de sesión inconsistentes,3,4,12,Alto,"Mitigar: cerradura, registro de visitas y bloqueo de pantalla",1–3 meses,Generado / juicio
+R09,A15/A03,Incidentes no detectados,Registros incompletos y sin alertas,3,4,12,Alto,"Mitigar: centralizar logs, revisar alertas y retención",1–3 meses,Generado / juicio
+R10,A14/A03,Indisponibilidad de Internet,Proveedor único y sin procedimiento alterno,3,3,9,Moderado,Mitigar/transferir: SLA y procedimiento manual temporal,3–6 meses,Generado / juicio
+R11,A01/A03,Inyección SQL,Consultas sin parametrización en módulos hipotéticos,3,4,12,Alto,"Mitigar: consultas parametrizadas, permisos mínimos y revisión en laboratorio autorizado",1–3 meses,Generado / juicio
+R12,A16,Pérdida o robo de móvil,Bloqueo y cifrado no uniformes,2,4,8,Moderado,"Mitigar: cifrado, bloqueo y revocación de sesiones",3–6 meses,Generado / juicio
+R13,A17,Exposición por configuración incorrecta,Permisos de enlaces de nube sin revisión,3,4,12,Alto,"Mitigar: permisos restringidos, revisión de enlaces y MFA",1–3 meses,Generado / juicio
