@@ -22,4 +22,4 @@ C, I y D: 1 baja, 2 media, 3 alta. Suma: 8–9 crítico, 6–7 alto, 4–5 medio
 | A16 | Dispositivos móviles | Portátiles y móviles de acceso autorizado | Docencia | 3 | 2 | 2 | 7 | Alto | Pueden guardar sesiones o documentos. | Generado / juicio |
 | A17 | Servicios en la nube | Correo y repositorio documental en nube | Administración | 3 | 3 | 2 | 8 | Crítico | Almacenan comunicaciones y archivos institucionales. | Generado / juicio |
 
-Total: 17 activos, 14 críticos, 2 altos y 1 medios.
+Total: 17 activos: 14 críticos, 2 altos y 1 medio.
