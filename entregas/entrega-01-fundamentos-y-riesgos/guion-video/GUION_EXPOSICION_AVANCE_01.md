@@ -1,6 +1,6 @@
-# Guion cronometrado — 6:00
+# Guion de exposición — Entrega 01
 
-Duración estimada: seis minutos, diez láminas. Hablar con naturalidad; verificar duración real. Si se usa narración sintética, declararla al comenzar o en la descripción.
+Duración estimada: seis minutos. Exposición organizada en diez láminas.
 
 ## 1. Fundamentos, entorno organizacional y gestión de riesgos (00:00–00:36)
 **En pantalla:** Corporación Educativa Ecuador (CEE).
